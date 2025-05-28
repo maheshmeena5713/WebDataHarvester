@@ -279,9 +279,9 @@ export default function Settings() {
                       <SelectValue />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="low">Low (>100KB)</SelectItem>
-                      <SelectItem value="medium">Medium (>500KB)</SelectItem>
-                      <SelectItem value="high">High (>1MB)</SelectItem>
+                      <SelectItem value="low">Low (&gt;100KB)</SelectItem>
+                      <SelectItem value="medium">Medium (&gt;500KB)</SelectItem>
+                      <SelectItem value="high">High (&gt;1MB)</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
