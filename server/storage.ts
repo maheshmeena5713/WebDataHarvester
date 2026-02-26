@@ -7,7 +7,7 @@ import {
   type ErrorLog, type InsertErrorLog,
   type SystemMetric, type InsertSystemMetric
 } from "@shared/schema";
-import { db } from "./db";
+import { db } from "./db-local";
 import { eq, desc, and, gte, lte, count, sql } from "drizzle-orm";
 
 export interface IStorage {

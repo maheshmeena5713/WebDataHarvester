@@ -126,6 +126,9 @@ export const insertExhibitionSchema = createInsertSchema(exhibitions).omit({
   id: true,
   extractedAt: true,
   updatedAt: true,
+}).extend({
+  startDate: z.string().transform((str) => new Date(str)),
+  endDate: z.string().transform((str) => new Date(str)),
 });
 
 export const insertScrapingJobSchema = createInsertSchema(scrapingJobs).omit({
